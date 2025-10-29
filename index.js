@@ -1,5 +1,5 @@
 let calculateTotal = function(subtotal, shipping) {
-return subtotal, shipping
+return subtotal, shipping;
 }
 
 const default_value = 2.50;
